@@ -23,3 +23,12 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
   - Yushan expuso la mayor parte del pitch.
 - **Resultado:** exposición realizada correctamente, debate finalizado con sensaciones muy positivas por parte del grupo.  
 ---
+# Sprint Retrospective
+
+***
+
+* **More of:**
+* **Stop doing:** 
+* **Keep doing:** 
+* **Start doing:** 
+* **Less of:** 
