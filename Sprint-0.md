@@ -24,12 +24,6 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
 - **Resultado:** exposición realizada correctamente, debate finalizado con sensaciones muy positivas por parte del grupo.  
 ---
 # Sprint Retrospective
-
-Documentación asociada al Sprint 0.
-Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospective.
-
----
-# Sprint Retrospective
 ### Qué fue bien
 - **Idea definida claramente:** *“IA que te lleva a casa por la ruta más rápida y, sobre todo, más segura.”*  
 - **Pitch elaborado colectivamente:** Yushan redactó dos versiones, Pablo, Mario y Carlota revisaron, y finalmente se presentó en la exposición de manera exitosa.  
