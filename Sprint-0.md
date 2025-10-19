@@ -12,3 +12,13 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
 - **Objetivo:** definir la idea base y preparar la memoria para subir antes de la exposición.
 - **Pitch:** a redactar por Yushan en dos versiones (una corta y una extendida).  
 ---
+# Sprint Review
+
+- **Memoria subida el 7/10 a las 20:29 por Carlota.**
+- **Pitch definitivo** leído por el 8/10 en clase.
+- **Participación:**  
+  - Pablo coordinó parte de la comunicación y definió el actor para el debate (“Personas que pueden ser grabadas por las gafas”), preparando también algunas notas.  
+  - Carlota confirmó la entrega y participó activamente en el rol de contraparte además de hacer de gancho en el pitch.  
+  - Mario aportó ideas sobre el debate (“baños, copyright, dueños del cine”) y debatió de manera activa.
+- **Resultado:** exposición realizada correctamente, debate finalizado con sensaciones muy positivass del grupo.  
+---
