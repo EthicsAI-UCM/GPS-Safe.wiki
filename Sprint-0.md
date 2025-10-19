@@ -25,8 +25,6 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
 ---
 # Sprint Retrospective
 
-***
-
 * **More of:**
 * **Stop doing:** 
 * **Keep doing:** 
