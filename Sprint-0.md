@@ -20,5 +20,6 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
   - Pablo coordinó parte de la comunicación y definió el actor para el debate (“Personas que pueden ser grabadas por las gafas”), preparando también algunas notas.  
   - Carlota confirmó la entrega y participó activamente en el rol de contraparte además de hacer de gancho en el pitch.  
   - Mario aportó ideas sobre el debate (“baños, copyright, dueños del cine”) y debatió de manera activa.
-- **Resultado:** exposición realizada correctamente, debate finalizado con sensaciones muy positivass del grupo.  
+  - Yushan expuso la mayor parte del pitch.
+- **Resultado:** exposición realizada correctamente, debate finalizado con sensaciones muy positivas por parte del grupo.  
 ---
