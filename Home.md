@@ -8,6 +8,8 @@ Roles:
   - **Product Owner**: Pablo
   - **Experto Git**: Artem
 
+*¡Pendiente:* añadir link a los backlogs correspondientes en cada Sprint!
+
 ### Sprint 2 (28/10 - 04/11)
 * [Backlog]()
 * [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-2)
