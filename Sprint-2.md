@@ -2,7 +2,11 @@ Documentación asociada al **Sprint 2**. Se incluyen los informes de Sprint Plan
 
 ---
 # Sprint Planning 
-
+- Roles: 
+  - **Team Advocate**: Yushan
+  - **Scrum Master**: Carlota
+  - **Product Owner**: Pablo
+  - **Experto Git**: Artem
 - **Tareas definidas:**
   - Especificar la **propiedad intelectual** del proyecto (licencias)
   - Especificar el **modelo de negocio** en base a ello
