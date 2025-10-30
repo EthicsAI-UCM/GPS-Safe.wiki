@@ -1,6 +1,13 @@
 # ¡Bienvenid@ a la wiki del repositorio GPS-Safe!
 
 En esta wiki, encontrarás toda la documentación relacionada con el desarrollo del proyecto para la asignatura Ética de Datos e Inteligencia Artificial.
+
+- Roles: 
+  - **Team Advocate**: Yushan
+  - **Scrum Master**: Carlota
+  - **Product Owner**: Pablo
+  - **Experto Git**: Artem
+
 ### Sprint 2 (28/10 - 04/11)
 * [Backlog]()
 * [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-2)
