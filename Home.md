@@ -2,7 +2,7 @@
 
 En esta wiki, encontrarás toda la documentación relacionada con el desarrollo del proyecto para la asignatura Ética de Datos e Inteligencia Artificial.
 
-- Roles: 
+Roles: 
   - **Team Advocate**: Yushan
   - **Scrum Master**: Carlota
   - **Product Owner**: Pablo
