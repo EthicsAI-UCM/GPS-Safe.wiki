@@ -12,22 +12,22 @@ Documentación asociada al Sprint 1. Se incluyen los informes de Sprint Planning
  
 ---
 # Sprint Review
-Memoria final subida el 21/10 a las 18:35 por Carlota, incluyendo los tres anexos: Memoria principal, Respuesta a los Puntos de Debate y Tema de Privacidad.
-Pitch definitivo leído y validado por el equipo durante la preparación de la exposición final.
+- Memoria final subida el 21/10 a las 18:35 por Carlota, incluyendo los tres anexos: Memoria principal, Respuesta a los Puntos de Debate y Tema de Privacidad.
+- Pitch definitivo leído y validado por el equipo durante la preparación de la exposición final.
 
-Participación:
+- Participación:
 
-Pablo actuó como Product Owner, coordinando la estructura de la memoria, la integración del pitch y la revisión de los anexos. También impulsó la organización del GitHub y la coherencia general del proyecto.
+    - Pablo actuó como Product Owner, coordinando la estructura de la memoria, la integración del pitch y la revisión de los anexos. También impulsó la organización del GitHub y la coherencia general del proyecto.
 
-Carlota, como Scrum Master, gestionó la planificación y supervisó el cumplimiento de los plazos, además de encargarse de la parte de privacidad y del enfoque ético conforme al IA Act y RGPD.
+    - Carlota, como Scrum Master, gestionó la planificación y supervisó el cumplimiento de los plazos, además de encargarse de la parte de privacidad y del enfoque ético conforme al IA Act y RGPD.
 
-Artem implementó el repositorio en GitHub, definió el Product Backlog, el Sprint Planning y la estructura de issues con etiquetas de prioridad y tamaño.
+    - Artem implementó el repositorio en GitHub, definió el Product Backlog, el Sprint Planning y la estructura de issues con etiquetas de prioridad y tamaño.
 
-Yushan elaboró la versión principal del anexo legal, y dio forma a la memoria.
+    - Yushan elaboró la versión principal del anexo legal, y dio forma a la memoria.
 
-Mario desarrolló parte de los argumentos sobre riesgos sociales además de diseñar el mock-up.
+    - Mario desarrolló parte de los argumentos sobre riesgos sociales además de diseñar el mock-up.
 
-Resultado:
+- Resultado:
 Entrega completada satisfactoriamente, memoria subida en plazo, pitch consolidado y mock-up finalizado. El equipo mostró una evolución clara respecto al Sprint 0, con metodología más madura y documentación completa.
 
 ---
