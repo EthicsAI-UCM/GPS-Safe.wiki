@@ -13,7 +13,7 @@ Roles:
 * [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-3)
 
 ### Sprint 2 (28/10 - 04/11)
-* [Backlog](https://github.com/orgs/EthicsAI-UCM/projects/4/views/1?filterQuery=iteration%3A)
+* [Backlog](https://github.com/orgs/EthicsAI-UCM/projects/4/views/1?filterQuery=iteration%3A"Iteration+2")
 * [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-2)
 
 ### Sprint 1 (14/10 - 21/10)
