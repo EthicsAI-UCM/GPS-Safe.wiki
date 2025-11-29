@@ -8,6 +8,10 @@ Roles:
   - **Product Owner**: Pablo
   - **Experto Git**: Artem
 
+### Sprint 4 (02/12 - 09/12)
+* [Backlog](https://github.com/orgs/EthicsAI-UCM/projects/4/views/1?filterQuery=iteration%3A"Iteration+4")
+* [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-4)
+
 ### Sprint 3 (11/11 - 18/11)
 * [Backlog](https://github.com/orgs/EthicsAI-UCM/projects/4/views/1?filterQuery=iteration%3A"Iteration+3")
 * [Sprint details](https://github.com/EthicsAI-UCM/GPS-Safe/wiki/Sprint-3)
