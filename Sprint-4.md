@@ -15,7 +15,7 @@ Documentación asociada al **Sprint 4**. Se incluyen los informes de Sprint Plan
   * Identificar colectivos vulnerables.
   * Compromisos y métricas de equidad/fareness
 * Materiales: documento de Google compartido, wiki de GitHub, mock-up, canal de WhatsApp.
-* Entrega prevista: Martes por la tarde antes de la clase.
+* Entrega prevista: Lunes a medio día.
 * Objetivo: resumen de todas las entregas en una Model Card y profundizar la parte de los sesgos.
 ---
 # Sprint Review
